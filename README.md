@@ -71,6 +71,6 @@ Lets people ask a large database questions in plain English. Built at QLU.ai.
 
 <img src="assets/h-toolkit.png" width="90" alt="Toolkit" />
 
-<img src="assets/toolkit.png" width="100%" alt="Languages: Go, TypeScript, Python, SQL. Backend: Go Fiber, NestJS, FastAPI, REST, gRPC. Data: PostgreSQL, ClickHouse, Redis, RabbitMQ, Qdrant. LLMs: OpenAI, Anthropic and Gemini APIs, RAG, structured output. Platform: Kubernetes, Docker, GitHub Actions, Sentry, AWS, GCP. Testing: Go tests, Vitest, Playwright." />
+<img src="assets/toolkit.png" width="100%" alt="Languages: Go, TypeScript, Python, SQL. Backend: Go Fiber, NestJS, FastAPI, REST, gRPC. Data: PostgreSQL, ClickHouse, Redis, RabbitMQ, Qdrant. LLMs: OpenAI, Anthropic and Gemini APIs, RAG, structured output. Platform: Kubernetes, Docker, GitHub Actions, Sentry, AWS, GCP. Testing: Go tests, Vitest, Playwright. AI I build with: Claude Code, Claude, Codex, Gemini, Nano Banana." />
 
 <img src="https://komarev.com/ghpvc/?username=ShehzadAslamOza" width="1" height="1" alt="" />
